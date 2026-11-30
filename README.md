@@ -3,6 +3,7 @@
 Work in progress, please excuse the mess
 
 Current form is a flask app built on top of sqlite3 database
+
 A responsive single-page web application built with React that interfaces with the backend.
 
 > **Status:** Active Work in Progress — Currently supporting core Pokémon and Move queries while backend schema expansion is underway.
